@@ -42,6 +42,6 @@
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-unit-testing-unit-test-card-game-python-starter'>socs-software-engineering-practices-unit-testing-unit-test-card-game-python-starter</a></li>
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-unit-testing-unit-test-card-game-solution'>socs-software-engineering-practices-unit-testing-unit-test-card-game-solution</a></li>
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-unit-testing-unit-testing-calculator'>socs-software-engineering-practices-unit-testing-unit-testing-calculator</a></li>
-[Starting a lab](https://github.com/uog-cose/socs-software-engineering-practices-starting-a-lab/wiki)
+</ul></details>
 
-
+<p><a href="https://github.com/uog-cose/socs-software-engineering-practices-starting-a-lab/wiki">Starting a Lab Guide (Wiki)</a></p>
