@@ -17,7 +17,8 @@
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-doubling-fake-card-game-start'>socs-software-engineering-practices-doubling-fake-card-game-start</a></li>
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-doubling-fake-rock-paper-scissors-python'>socs-software-engineering-practices-doubling-fake-rock-paper-scissors-python</a></li>
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-doubling-mocking-rock-paper-scissor'>socs-software-engineering-practices-doubling-mocking-rock-paper-scissor</a></li>
- <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-doubling-stub-rock-paper-scissor'>socs-software-engineering-practices-doubling-stub-rock-paper-scissor</a></li>
+<li><a href='https://github.com/uog-cose/socs-software-engineering-practices-doubling-mocking-rock-paper-scissor'>socs-software-engineering-practices-doubling-mocking-rock-paper-scissor</a></li>
+ <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-doubling-mocking-start'>socs-software-engineering-practices-doubling-mocking-start</a></li>
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-doubling-stub-rock-paper-scissor-start'>socs-software-engineering-practices-doubling-stub-rock-paper-scissor-start</a></li>
 </ul></details><details><summary><b>Multi-Threading</b> (2 Examples)</summary><ul> <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-multi-threading-multithreading'>socs-software-engineering-practices-multi-threading-multithreading</a></li>
  <li><a href='https://github.com/uog-cose/socs-software-engineering-practices-multi-threading-singleton-multi-thread'>socs-software-engineering-practices-multi-threading-singleton-multi-thread</a></li>
